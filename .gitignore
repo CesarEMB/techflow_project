@@ -1,0 +1,43 @@
+# 🐍 Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Entornos virtuales
+venv/
+.env/
+.envrc
+
+# Logs
+*.log
+
+# 🐳 Docker
+*.pid
+*.sock
+
+# Odoo runtime
+*.db
+*.sqlite3
+
+# Filestore (muy importante ignorarlo)
+data/
+filestore/
+
+# Archivos temporales
+*.swp
+*.swo
+*~
+
+# VSCode / IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build / packaging
+dist/
+build/
+*.egg-info/
