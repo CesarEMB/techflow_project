@@ -20,10 +20,6 @@ venv/
 *.db
 *.sqlite3
 
-# Filestore (muy importante ignorarlo)
-data/
-filestore/
-
 # Archivos temporales
 *.swp
 *.swo
