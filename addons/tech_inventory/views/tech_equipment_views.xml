@@ -42,7 +42,6 @@
                         <page string="Datos Técnicos">
                             <group>
                                 <group>
-                                    evita 
                                     <field name="category_id" options="{'no_create': True, 'no_edit': True, 'no_open': True}"/>
                                     <field name="serial"/>
                                     <field name="purchase_date"/>
@@ -71,6 +70,10 @@
                             <div class="alert alert-warning" role="alert" invisible="state != 'repair'">
                                 ⚠️ Este equipo está en reparación, no puede ser asignado temporalmente.
                             </div>
+                        </page>
+
+                        <page string="valoraciones">
+                            <field name="rating_ids" />
                         </page>
                     </notebook>
                 </sheet>

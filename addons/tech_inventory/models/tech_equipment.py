@@ -60,6 +60,12 @@ class TechEquipment(models.Model):
         ('serial_unique', 'unique(serial)', 'El número de serie debe ser único!')
     ]
 
+    rating_ids = fields.One2many(
+        'tech.rating',
+        'equipment_id',
+        string='Valoraciones'
+    )
+
 
     #Compración del número de caracteres minimo para el "serial"
     @api.constrains('serial')

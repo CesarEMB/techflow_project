@@ -10,13 +10,14 @@
     'author': 'TechFlow',
     'website': '', #'https://techflow.com',
     'depends': ['base', 'mail', 'hr'],
-    'data': [
+ 'data': [
         'security/tech_security.xml',
         'security/ir.model.access.csv',
         'views/tech_category_views.xml',
         'views/tech_equipment_views.xml',
-        'views/menus.xml',
+        'views/tech_rating_views.xml', 
         'data/demo_data.xml',
+        'views/menus.xml',
     ],
     'demo': [],
     'installable': True,
